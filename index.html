@@ -1,78 +1,237 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ANSIEDAD 0 - Terapia Especializada en Ansiedad Generalizada</title>
-    <meta name="description" content="Terapia especializada en ansiedad generalizada con enfoque cognitivo-conductual. Más de 100 pacientes atendidos con 95% de mejora significativa.">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <style>
-        *{margin:0;padding:0;box-sizing:border-box}
-        body{font-family:'Inter',sans-serif;line-height:1.6;color:#333;background:linear-gradient(135deg,#667eea 0%,#764ba2 100%);min-height:100vh}
-        .container{max-width:1200px;margin:0 auto;padding:20px}
-        .hero{display:flex;flex-direction:column;justify-content:center;align-items:center;min-height:100vh;text-align:center;color:white}
-        .hero h1{font-size:3.5rem;margin-bottom:20px;font-weight:700}
-        .hero p{font-size:1.2rem;margin-bottom:30px;opacity:0.9}
-        .btn{display:inline-block;padding:15px 30px;margin:10px;border-radius:50px;text-decoration:none;font-weight:600;transition:all 0.3s ease}
-        .btn-primary{background:white;color:#667eea}
-        .btn-secondary{background:#06b6d4;color:white}
-        .btn:hover{transform:translateY(-3px);box-shadow:0 10px 20px rgba(0,0,0,0.2)}
-        .stats{display:flex;gap:30px;margin:40px 0;justify-content:center}
-        .stat{background:rgba(255,255,255,0.1);padding:20px;border-radius:15px;backdrop-filter:blur(10px)}
-        .stat-number{font-size:2.5rem;font-weight:700;margin-bottom:5px}
-        .contact-section{background:white;margin:40px 0;padding:40px;border-radius:20px;box-shadow:0 20px 40px rgba(0,0,0,0.1)}
-        .whatsapp-btn{background:#25d366;color:white;padding:15px 30px;border-radius:50px;text-decoration:none;font-weight:600;display:inline-flex;align-items:center;gap:10px;margin:10px}
-        .instagram-btn{background:linear-gradient(45deg,#f09433 0%,#e6683c 25%,#dc2743 50%,#cc2366 75%,#bc1888 100%);color:white;padding:15px 30px;border-radius:50px;text-decoration:none;font-weight:600;display:inline-flex;align-items:center;gap:10px;margin:10px}
-        @media(max-width:768px){.hero h1{font-size:2.5rem}.stats{flex-direction:column;gap:20px}.btn{display:block;margin:10px 0}}
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Paz & Bienestar</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0;}
+body{
+font-family:'Poppins',sans-serif;
+background:url('https://images.unsplash.com/photo-1506744038136-46273834b3fb') no-repeat center center fixed;
+background-size:cover;
+color:white;
+min-height:100vh;
+}
+.overlay{
+background:rgba(0,0,0,0.65);
+min-height:100vh;
+padding:20px;
+display:flex;
+flex-direction:column;
+align-items:center;
+}
+.logo{font-size:28px;font-weight:600;margin-top:20px;}
+.logo span{color:#2a9d8f;}
+h1{margin:20px 0;}
+button{
+background:#2a9d8f;
+color:white;
+border:none;
+padding:12px 22px;
+border-radius:25px;
+margin:8px;
+cursor:pointer;
+font-size:15px;
+}
+button:hover{background:#21867a;}
+.section{display:none;width:100%;max-width:500px;}
+.active{display:block;}
+.card{
+background:rgba(255,255,255,0.15);
+padding:20px;
+border-radius:15px;
+margin:15px auto;
+width:95%;
+backdrop-filter:blur(6px);
+}
+input,select,textarea{
+width:100%;
+padding:10px;
+border-radius:10px;
+border:none;
+margin:5px 0;
+font-size:15px;
+}
+textarea{resize:none;}
+#circle{
+width:150px;
+height:150px;
+background:radial-gradient(circle,#a8dadc,#2a9d8f);
+border-radius:50%;
+margin:20px auto;
+transition:1s;
+}
+</style>
 </head>
+
 <body>
-    <section class="hero">
-        <div class="container">
-            <h1>🧠 ANSIEDAD 0</h1>
-            <p>Terapia Especializada en Ansiedad Generalizada</p>
-            <p>Con terapia cognitivo-conductual y más de 10 años de experiencia</p>
-            
-            <div class="stats">
-                <div class="stat">
-                    <div class="stat-number">+100</div>
-                    <div>Pacientes Atendidos</div>
-                </div>
-                <div class="stat">
-                    <div class="stat-number">95%</div>
-                    <div>Mejora Significativa</div>
-                </div>
-                <div class="stat">
-                    <div class="stat-number">10+</div>
-                    <div>Años de Experiencia</div>
-                </div>
-            </div>
-            
-            <div style="margin-top:40px">
-                <a href="#agendar" class="btn btn-primary">Agendar Consulta</a>
-                <a href="https://wa.me/541127207434" class="btn btn-secondary">Contactar WhatsApp</a>
-            </div>
-        </div>
-    </section>
+<div class="overlay">
 
-    <section class="contact-section" id="agendar">
-        <div class="container" style="text-align:center">
-            <h2 style="margin-bottom:30px;color:#333">¿Listo para comenzar?</h2>
-            <p style="margin-bottom:30px;color:#666">Contactame directamente por WhatsApp o Instagram</p>
-            
-            <a href="https://wa.me/541127207434" class="whatsapp-btn">
-                <i class="fab fa-whatsapp"></i> WhatsApp: +54 11 2720-7434
-            </a>
-            
-            <a href="https://www.instagram.com/terapeuta.cristiano/" class="instagram-btn">
-                <i class="fab fa-instagram"></i> Instagram: @terapeuta.cristiano
-            </a>
-        </div>
-    </section>
+<!-- INICIO -->
+<section id="inicio" class="section active">
+<div class="logo">🌿 Paz <span>&</span> Bienestar</div>
+<h1>Tu espacio seguro</h1>
+<p>Psicoterapia online especializada en ansiedad</p>
+<button onclick="showSection('ejercicios')">Ejercicios</button>
+<button onclick="showSection('frases')">Frases</button>
+<button onclick="showSection('turnos')">Reservar turno</button>
+</section>
 
-    <footer style="text-align:center;padding:40px;color:white;opacity:0.8">
-        <p>© 2024 ANSIEDAD 0 - Terapia especializada en ansiedad generalizada</p>
-    </footer>
+<!-- EJERCICIOS -->
+<section id="ejercicios" class="section">
+<h1>Ejercicios terapéuticos</h1>
+
+<div class="card">
+<h3>Respiración guiada</h3>
+<div id="circle"></div>
+<p id="breathText">Presioná comenzar</p>
+<button onclick="startBreathing()">Comenzar</button>
+</div>
+
+<div class="card">
+<h3>Diario emocional</h3>
+<textarea rows="4" placeholder="Escribí cómo te sentís hoy..."></textarea>
+</div>
+
+<div class="card">
+<h3>Desafío de pensamientos</h3>
+<p>¿Este pensamiento es un hecho o una interpretación?</p>
+</div>
+
+<div class="card">
+<h3>Escala de ansiedad</h3>
+<p>Del 1 al 10 ¿cuánto sentís ahora?</p>
+</div>
+
+<div class="card">
+<h3>Visualización positiva</h3>
+<p>Cerrá los ojos e imaginá tu lugar seguro.</p>
+</div>
+
+<button onclick="showSection('inicio')">Volver</button>
+</section>
+
+<!-- FRASES -->
+<section id="frases" class="section">
+<h1>Frases terapéuticas</h1>
+<p id="fraseTexto">Tu proceso es válido.</p>
+<button onclick="nuevaFrase()">Cambiar frase</button>
+<button onclick="showSection('inicio')">Volver</button>
+</section>
+
+<!-- TURNOS -->
+<section id="turnos" class="section">
+<h1>Reservar turno</h1>
+
+<div class="card">
+<form id="turnoForm">
+
+<input type="text" name="nombre" placeholder="Tu nombre" required>
+<input type="email" name="email" placeholder="Tu email" required>
+<input type="date" name="fecha" required>
+
+<select name="hora" required>
+<option value="">Elegir horario</option>
+</select>
+
+<textarea name="mensaje" placeholder="Mensaje adicional"></textarea>
+
+<button type="submit">Confirmar turno</button>
+
+</form>
+</div>
+
+<button onclick="showSection('inicio')">Volver</button>
+</section>
+
+</div>
+
+<script>
+
+// URL GOOGLE SCRIPT
+const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxztLDro8_DJWrHM7ZAzeuvqlt-lHd0ddus_PyEt7KZx6LPb1FyN16jZFyzFVtQhynrdA/exec";
+
+// CAMBIO DE SECCIONES
+function showSection(id){
+document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));
+document.getElementById(id).classList.add('active');
+}
+
+// HORARIOS 9 A 20
+const selectHora = document.querySelector("select[name='hora']");
+for(let h=9; h<=20; h++){
+let hora = h.toString().padStart(2,'0') + ":00";
+let option = document.createElement("option");
+option.value = hora;
+option.textContent = hora;
+selectHora.appendChild(option);
+}
+
+// FRASES
+const frases=[
+"Respirar también es avanzar.",
+"No estás solo en esto.",
+"Cada paso cuenta.",
+"La ansiedad no te define.",
+"Hoy elegís cuidarte.",
+"Tu mente puede aprender calma.",
+"Sentir no es peligroso.",
+"Tu proceso tiene sentido."
+];
+
+function nuevaFrase(){
+let random=Math.floor(Math.random()*frases.length);
+document.getElementById("fraseTexto").innerText=frases[random];
+}
+
+// RESPIRACIÓN
+function startBreathing(){
+const circle=document.getElementById("circle");
+const text=document.getElementById("breathText");
+text.innerText="Inhalá...";
+circle.style.transform="scale(1.6)";
+setTimeout(()=>{
+text.innerText="Exhalá...";
+circle.style.transform="scale(1)";
+},4000);
+}
+
+// ENVÍO FORMULARIO
+document.getElementById("turnoForm").addEventListener("submit", function(e){
+
+e.preventDefault();
+
+const formData = new FormData(this);
+const data = Object.fromEntries(formData.entries());
+
+fetch(SCRIPT_URL,{
+method:"POST",
+body:JSON.stringify(data)
+})
+.then(res=>res.text())
+.then(response=>{
+
+// WhatsApp
+let waMsg=`Hola, soy ${data.nombre}. Confirmo turno el ${data.fecha} a las ${data.hora}. ${data.mensaje || ""}`;
+window.open(`https://wa.me/5491127207434?text=${encodeURIComponent(waMsg)}`, "_blank");
+
+alert("Turno enviado correctamente");
+this.reset();
+showSection("inicio");
+
+})
+.catch(error=>{
+alert("Error al enviar turno");
+});
+
+});
+
+</script>
+
 </body>
 </html>
+
+
